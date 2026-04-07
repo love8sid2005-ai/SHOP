@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">ЦЕХ 85</string>
+    <string name="splash_subtitle">БЫСТРОЕ ПИТАНИЕ</string>
+    <string name="splash_slogan">КАЧЕСТВО | СКОРОСТЬ | СТИЛЬ</string>
+
+    <!-- Главный экран -->
+    <string name="main_welcome">ДОБРО ПОЖАЛОВАТЬ</string>
+    <string name="main_promo_title">АКЦИЯ НЕДЕЛИ</string>
+    <string name="main_promo_subtitle">Двойной бургер + картошка фри</string>
+    <string name="main_promo_price">399 ₽</string>
+    <string name="main_menu_button">МЕНЮ</string>
+    <string name="main_cart_button">КОРЗИНА</string>
+    <string name="main_profile_button">ПРОФИЛЬ</string>
+    <string name="main_popular_title">ПОПУЛЯРНОЕ СЕГОДНЯ</string>
+
+    <!-- Меню -->
+    <string name="menu_title">МЕНЮ</string>
+    <string name="menu_burgers">БУРГЕРЫ</string>
+    <string name="menu_snacks">ЗАКУСКИ</string>
+    <string name="menu_drinks">НАПИТКИ</string>
+    <string name="menu_desserts">ДЕСЕРТЫ</string>
+    <string name="menu_combo">КОМБО</string>
+    <string name="menu_add_to_cart">В КОРЗИНУ</string>
+    <string name="menu_already_in_cart">В КОРЗИНЕ</string>
+
+    <!-- Корзина -->
+    <string name="cart_title">КОРЗИНА</string>
+    <string name="cart_empty">КОРЗИНА ПУСТА</string>
+    <string name="cart_empty_subtitle">Добавьте блюда из меню</string>
+    <string name="cart_total">ИТОГО:</string>
+    <string name="cart_checkout">ОФОРМИТЬ ЗАКАЗ</string>
+    <string name="cart_clear">ОЧИСТИТЬ</string>
+    <string name="cart_remove">УДАЛИТЬ</string>
+
+    <!-- Профиль -->
+    <string name="profile_title">ПРОФИЛЬ</string>
+    <string name="profile_guest">ГОСТЬ</string>
+    <string name="profile_login_hint">Введите имя</string>
+    <string name="profile_login_button">ВОЙТИ</string>
+    <string name="profile_logout_button">ВЫЙТИ</string>
+    <string name="profile_orders_title">ИСТОРИЯ ЗАКАЗОВ</string>
+    <string name="profile_no_orders">Нет заказов</string>
+    <string name="profile_bonus_title">БОНУСНЫЙ БАЛАНС</string>
+    <string name="profile_bonus_value">0 ₽</string>
+
+    <!-- Оформление заказа -->
+    <string name="checkout_title">ОФОРМЛЕНИЕ</string>
+    <string name="checkout_name_hint">Ваше имя</string>
+    <string name="checkout_phone_hint">Телефон</string>
+    <string name="checkout_address_hint">Адрес доставки</string>
+    <string name="checkout_comment_hint">Комментарий к заказу</string>
+    <string name="checkout_payment_cash">НАЛИЧНЫМИ</string>
+    <string name="checkout_payment_card">КАРТОЙ</string>
+    <string name="checkout_button">ПОДТВЕРДИТЬ ЗАКАЗ</string>
+    <string name="checkout_success_title">ЗАКАЗ ПРИНЯТ!</string>
+    <string name="checkout_success_message">Спасибо за заказ. Ожидайте звонка оператора</string>
+    <!-- Навигация -->
+    <string name="nav_home">Главная</string>
+    <string name="nav_menu">Меню</string>
+    <string name="nav_cart">Корзина</string>
+    <string name="nav_profile">Профиль</string>
+
+    <!-- Общие -->
+    <string name="currency">₽</string>
+    <string name="ok">ОК</string>
+    <string name="cancel">ОТМЕНА</string>
+</resources>
